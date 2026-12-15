@@ -8,3 +8,8 @@ exports.findOne = async (req, res, next) => {
     next(err)
   }
 }
+
+//busca datos de un usuario por id en la base de datos, luego envia la respuesta al cliente, todo esto es una funcion 
+
+
+//MUY IMPORTANTE LA ID NUNCA COMO PARTE DE LA URL 
