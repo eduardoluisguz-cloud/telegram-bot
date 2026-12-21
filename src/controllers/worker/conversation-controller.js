@@ -21,3 +21,15 @@ exports.findOne = async (req, res, next) => {
     next(err)
   }
 }
+
+exports.delete = async (req, res, next) => {
+  try {
+    console.log(req.body)
+
+    const result = { name: 'Edu' }
+
+    res.status(200).send(result)
+  } catch (err) {
+    next(err)
+  }
+}
