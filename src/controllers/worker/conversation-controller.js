@@ -24,7 +24,7 @@ exports.findOne = async (req, res, next) => {
 
 exports.delete = async (req, res, next) => {
   try {
-    console.log(req.body)
+    console.log(req.params.id)
 
     const result = { name: 'Edu' }
 
