@@ -1,6 +1,8 @@
 exports.findOne = async (req, res, next) => {
   try {
-    console.log(req.params.id)
+    console.log(req.params.category)
+    console.log(req.params.productName)
+
     const result = { name: "hola" }
 
     res.status(200).send(result)
@@ -9,7 +11,26 @@ exports.findOne = async (req, res, next) => {
   }
 }
 
-//busca datos de un usuario por id en la base de datos, luego envia la respuesta al cliente, todo esto es una funcion 
+exports.create = async (req, res, next) => {
+  try {
+    console.log(req.body.name)
 
+    const result = { name: "hola" }
 
-//MUY IMPORTANTE LA ID NUNCA COMO PARTE DE LA URL 
+    res.status(200).send(result)
+  } catch (err) {
+    next(err)
+  }
+}
+
+exports.findAll = async (req, res, next) => {
+  try {
+    console.log("despues del middleware")
+
+    const result = { name: "hola" }
+
+    res.status(200).send(result)
+  } catch (err) {
+    next(err)
+  }
+}
