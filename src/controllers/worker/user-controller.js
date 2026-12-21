@@ -1,9 +1,9 @@
 exports.findOne = async (req, res, next) => {
   try {
-    console.log(req.params.category)
-    console.log(req.params.productName)
+    console.log(req.params.id)
+    console.log(req.params.categoria)
 
-    const result = { name: "hola" }
+    const result = { name: "Hola como estas" }
 
     res.status(200).send(result)
   } catch (err) {
@@ -13,9 +13,9 @@ exports.findOne = async (req, res, next) => {
 
 exports.create = async (req, res, next) => {
   try {
-    console.log(req.body.name)
+    console.log(req.body)
 
-    const result = { name: "hola" }
+    const result = { name: "estas en create" }
 
     res.status(200).send(result)
   } catch (err) {
